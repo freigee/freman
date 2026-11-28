@@ -1,0 +1,57 @@
+{
+  "_ayuda": "Todo lo que diga [COMPLETAR] no se muestra en la web hasta que lo reemplaces por el dato real.",
+  "contacto": {
+    "whatsapp": "5491167595053",
+    "whatsappVisible": "11 6759-5053",
+    "instagram": "freman.arg",
+    "mail": "freigi22fn@gmail.com",
+    "direccion": "Río Turbio 3769",
+    "localidad": "Florencio Varela, Buenos Aires",
+    "mapaUrl": "https://www.google.com/maps?q=R%C3%ADo+Turbio+3769,+Florencio+Varela,+Buenos+Aires&output=embed",
+    "comoLlegarUrl": "https://www.google.com/maps/search/?api=1&query=R%C3%ADo+Turbio+3769,+Florencio+Varela,+Buenos+Aires"
+  },
+  "horariosRetiro": "[COMPLETAR]",
+  "panesPorPaquete": 6,
+  "marquesina": [
+    "Envíos a todo el país",
+    "Retiro en fábrica",
+    "Muestras sin cargo para locales",
+    "Sin pedido mínimo",
+    "Paquetes de 6 panes",
+    "Panes de 10 y 12 cm"
+  ],
+  "faq": [
+    {
+      "pregunta": "¿Venden por menor?",
+      "respuesta": "Sí. Armás tu pedido acá en la web eligiendo cuántos paquetes de 6 querés, lo mandás por WhatsApp y coordinamos el retiro o el envío."
+    },
+    {
+      "pregunta": "¿Hay pedido mínimo?",
+      "respuesta": "No. Los panes se venden en paquetes de 6 y podés llevar uno solo: no hay cantidad mínima."
+    },
+    {
+      "pregunta": "¿Hacen envíos al interior?",
+      "respuesta": "Sí, hacemos envíos a todo el país. Escribinos por WhatsApp con tu localidad y lo coordinamos."
+    },
+    {
+      "pregunta": "¿Cómo pido una muestra para mi local?",
+      "respuesta": "Completá el formulario de la sección «¿Tenés un local?». Se abre WhatsApp con tus datos listos para enviar y te contactamos para coordinar la muestra sin cargo."
+    },
+    {
+      "pregunta": "¿Cómo accedo a precios mayoristas?",
+      "respuesta": "Los precios mayoristas los pasamos por WhatsApp. Contanos qué local tenés y cuántos panes usás por semana."
+    },
+    {
+      "pregunta": "¿Qué tamaños tienen?",
+      "respuesta": "Todos nuestros panes salen en 10 cm y 12 cm, y se venden en paquetes de 6."
+    },
+    {
+      "pregunta": "¿Qué medios de pago aceptan?",
+      "respuesta": "[COMPLETAR]"
+    },
+    {
+      "pregunta": "¿Cómo conservo el pan?",
+      "respuesta": "[COMPLETAR]"
+    }
+  ]
+}

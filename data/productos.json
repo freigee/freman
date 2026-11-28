@@ -1,0 +1,134 @@
+{
+  "_ayuda": "Precios MINORISTAS en pesos POR PAQUETE de 6 panes, sin puntos ni signos (ej: 3600). El de 12 cm sale 100 pesos más por pan, o sea 600 más por paquete. Si un precio es null, la tarjeta muestra 'Consultar precio'. 'tamanos' puede ser [\"10 cm\", \"12 cm\"] o [\"Formato único\"]. 'tipo' de foto: 'recorte' (PNG/WebP sin fondo) o 'foto' (con fondo, se muestra en un marco de cúpula).",
+  "categorias": [
+    {
+      "id": "todos",
+      "nombre": "Todos"
+    },
+    {
+      "id": "pan-de-papa",
+      "nombre": "Pan de papa"
+    },
+    {
+      "id": "formatos",
+      "nombre": "Formatos"
+    }
+  ],
+  "productos": [
+    {
+      "id": "premium",
+      "nombre": "Pan Premium",
+      "categoria": "pan-de-papa",
+      "destacado": true,
+      "descripcion": "Nuestro pan estrella: cobrizo intenso, laqueado, con una miga suave que se apelmaza con la hamburguesa.",
+      "tamanos": [
+        "10 cm",
+        "12 cm"
+      ],
+      "precios": {
+        "10 cm": 3900,
+        "12 cm": 4500
+      },
+      "imagen": "assets/productos/pan-premium-02.webp",
+      "tipo": "recorte",
+      "ancho": 900,
+      "alto": 584,
+      "alt": "Pan Premium de perfil sobre la mesada de la fábrica, cobrizo, laqueado y con la cúpula bien marcada"
+    },
+    {
+      "id": "classic",
+      "nombre": "Pan de papa Classic",
+      "categoria": "pan-de-papa",
+      "descripcion": "El dorado de siempre: miga suave, brillo justo y la cúpula que sostiene cualquier hamburguesa.",
+      "tamanos": [
+        "10 cm",
+        "12 cm"
+      ],
+      "precios": {
+        "10 cm": 3600,
+        "12 cm": 4200
+      },
+      "imagen": "assets/productos/pan-classic-02.webp",
+      "tipo": "recorte",
+      "ancho": 700,
+      "alto": 443,
+      "alt": "Pan de papa Classic de perfil, dorado, con forma de cúpula"
+    },
+    {
+      "id": "sesamo",
+      "nombre": "Pan de papa con sésamo",
+      "categoria": "pan-de-papa",
+      "descripcion": "Pan de papa cubierto de sésamo, para las hamburguesas que piden un poco más de textura.",
+      "tamanos": [
+        "10 cm",
+        "12 cm"
+      ],
+      "precios": {
+        "10 cm": 3720,
+        "12 cm": 4320
+      },
+      "imagen": "assets/productos/pan-sesamo-01.webp",
+      "tipo": "recorte",
+      "ancho": 718,
+      "alto": 576,
+      "alt": "Pan de papa cubierto de semillas de sésamo"
+    },
+    {
+      "id": "parmesano",
+      "nombre": "Pan de papa con parmesano",
+      "categoria": "pan-de-papa",
+      "descripcion": "Pan de papa con parmesano horneado arriba. Dorado, intenso y con carácter.",
+      "tamanos": [
+        "10 cm",
+        "12 cm"
+      ],
+      "precios": {
+        "10 cm": 3840,
+        "12 cm": 4440
+      },
+      "imagen": "assets/productos/pan-parmesano-01.webp",
+      "tipo": "foto",
+      "ancho": 470,
+      "alto": 440,
+      "alt": "Pan de papa con parmesano horneado, sobre la bandeja de la fábrica"
+    },
+    {
+      "id": "sliders",
+      "nombre": "Sliders",
+      "categoria": "formatos",
+      "descripcion": "Panes suaves y parejos para armar hamburguesas para compartir.",
+      "tamanos": [
+        "10 cm",
+        "12 cm"
+      ],
+      "precios": {
+        "10 cm": 3420,
+        "12 cm": 4020
+      },
+      "imagen": "assets/productos/sliders.webp",
+      "tipo": "foto",
+      "ancho": 798,
+      "alto": 1389,
+      "alt": "Sliders dorados y brillantes, uno al lado del otro en la bandeja"
+    },
+    {
+      "id": "lomitero",
+      "nombre": "Lomiteros",
+      "categoria": "formatos",
+      "descripcion": "El pan alargado para lomitos y sándwiches bien cargados.",
+      "tamanos": [
+        "10 cm",
+        "12 cm"
+      ],
+      "precios": {
+        "10 cm": 5100,
+        "12 cm": 5700
+      },
+      "imagen": "assets/productos/lomitero-01.webp",
+      "tipo": "recorte",
+      "ancho": 700,
+      "alto": 406,
+      "alt": "Dos panes lomiteros alargados, uno cortado al medio mostrando la miga"
+    }
+  ]
+}

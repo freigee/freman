@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://freigee.github.io/freman/sitemap.xml

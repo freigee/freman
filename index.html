@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Freman — Panes de hamburguesa premium en Florencio Varela</title>
+  <meta name="description" content="Panes de papa premium para hamburguesas, hechos en Florencio Varela. Más de 10.000 panes por semana, en 10 y 12 cm. Venta minorista sin mínimo, precios mayoristas por WhatsApp y envíos a todo el país.">
+  <meta name="theme-color" content="#570208">
+
+  <link rel="canonical" href="https://freigee.github.io/freman/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://freigee.github.io/freman/">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Freman">
+  <meta property="og:title" content="Freman — Panes de hamburguesa premium">
+  <meta property="og:description" content="Panes de papa premium hechos en Florencio Varela. Más de 10.000 por semana, iguales en cada pedido.">
+  <meta property="og:image" content="https://freigee.github.io/freman/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Prata&display=swap">
+  <link rel="preload" as="image" href="assets/productos/pan-premium-02.webp" fetchpriority="high">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script>
+    // Las animaciones se muestran siempre (decisión del cliente).
+    // Si GSAP no llega a cargar, a los 4 s se muestra todo igual.
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js', 'anim');
+      setTimeout(function () { if (!window.__fremanAnim) d.classList.remove('anim'); }, 4000);
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Freman — Panes Premium",
+    "description": "Fábrica de panes de hamburguesa premium. Venta minorista y mayorista, envíos a todo el país.",
+    "url": "https://freigee.github.io/freman/",
+    "image": "https://freigee.github.io/freman/assets/og-image.jpg",
+    "logo": "https://freigee.github.io/freman/assets/logo/freman-logo-bordo.png",
+    "telephone": "+54 9 11 6759-5053",
+    "email": "freigi22fn@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Río Turbio 3769",
+      "addressLocality": "Florencio Varela",
+      "addressRegion": "Buenos Aires",
+      "addressCountry": "AR"
+    },
+    "areaServed": "AR",
+    "sameAs": ["https://instagram.com/freman.arg"]
+  }
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- Íconos reutilizables -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-cupula" viewBox="0 0 24 14"><path d="M1.5 13C1.5 5.8 6.2 1 12 1s10.5 4.8 10.5 12z"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 7.9c-.1-1.6-.4-3-1.6-4.2S17.7 2.2 16.1 2.1C14.4 2 9.6 2 7.9 2.1 6.3 2.2 4.9 2.5 3.7 3.7S2.2 6.3 2.1 7.9C2 9.6 2 14.4 2.1 16.1c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.2 1.6c1.7.1 6.5.1 8.2 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.7.1-6.5 0-8.2zm-2.1 10a3.3 3.3 0 0 1-1.9 1.9c-1.3.5-4.4.4-5.9.4s-4.6.1-5.9-.4a3.3 3.3 0 0 1-1.9-1.9c-.5-1.3-.4-4.4-.4-5.9s-.1-4.6.4-5.9a3.3 3.3 0 0 1 1.9-1.9C7.4 3.7 10.5 3.8 12 3.8s4.6-.1 5.9.4a3.3 3.3 0 0 1 1.9 1.9c.5 1.3.4 4.4.4 5.9s.1 4.6-.4 5.9z"/></symbol>
+    <symbol id="i-bolsa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M4.5 8h15l-1.2 12.5H5.7zM8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></symbol>
+    <symbol id="i-cerrar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+  </svg>
+
+  <!-- 1. Marquesina -->
+  <div class="marquesina" aria-label="Beneficios">
+    <div class="marquesina__pista" data-marquesina>
+      <ul class="marquesina__grupo">
+        <li>Envíos a todo el país</li><li>Retiro en fábrica</li><li>Muestras sin cargo para locales</li><li>Sin pedido mínimo</li><li>Panes de 10 y 12 cm</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 2. Header -->
+  <header class="header" data-header>
+    <div class="header__in">
+      <a class="header__logo" href="#inicio" aria-label="Freman, volver al inicio">
+        <img src="assets/logo/freman-logo-transparente.webp" width="480" height="174" alt="Freman Panes Premium">
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <ul>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#como-pedir">Cómo pedir</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="header__acciones">
+        <a class="btn btn--dorado btn--chico header__wa" data-wa href="https://wa.me/5491167595053" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+        <button class="carrito-btn" type="button" data-abrir-carrito aria-controls="carrito" aria-label="Abrir pedido, 0 productos">
+          <svg aria-hidden="true"><use href="#i-bolsa"/></svg>
+          <span class="carrito-btn__n" data-carrito-n hidden>0</span>
+        </button>
+        <button class="hamburguesa" type="button" data-abrir-menu aria-controls="menu" aria-expanded="false">
+          <span class="sr-only">Abrir menú</span><span class="hamburguesa__l"></span><span class="hamburguesa__l"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú mobile -->
+  <div class="menu grano" id="menu" data-menu hidden>
+    <nav aria-label="Menú">
+      <ol class="menu__lista">
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#como-pedir">Cómo pedir</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ol>
+    </nav>
+    <div class="menu__pie">
+      <a class="btn btn--dorado" data-wa href="https://wa.me/5491167595053" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      <a class="menu__ig" data-ig href="https://instagram.com/freman.arg" target="_blank" rel="noopener">@freman.arg</a>
+    </div>
+  </div>
+
+  <main id="contenido">
+
+    <!-- 3. Hero "El leudado" -->
+    <section class="hero grano" id="inicio" aria-labelledby="hero-titulo">
+      <div class="hero__escena">
+        <div class="hero__slot" data-hero-slot>
+          <div class="hero__viajero" data-viajero>
+            <div class="hero__leudo" data-leudo>
+              <img class="hero__pan" src="assets/productos/pan-premium-02.webp" width="900" height="584" alt="" fetchpriority="high" decoding="async">
+              <span class="hero__brillo" data-brillo aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+        <p class="hero__marca" aria-hidden="true" data-marca><span>F</span><span>R</span><span>E</span><span>M</span><span>A</span><span>N</span></p>
+        <p class="hero__tagline" data-hero-in>Panes premium</p>
+      </div>
+      <div class="hero__texto">
+        <h1 class="hero__titulo" id="hero-titulo" data-hero-in>El pan que hace grande a tu hamburguesa.</h1>
+        <div class="hero__lado">
+          <p class="hero__bajada" data-hero-in>Panes de papa premium hechos en Florencio Varela. Más de 10.000 por semana, iguales en cada pedido.</p>
+          <div class="botones" data-hero-in>
+            <a class="btn btn--dorado" href="#productos">Ver productos</a>
+            <a class="btn btn--linea" href="#muestra">Pedí tu muestra sin cargo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Números -->
+    <section class="cifras grano" aria-label="Freman en números">
+      <ul class="cifras__lista">
+        <li class="cifra">
+          <span class="cifra__num" data-contar="10000">+10.000</span>
+          <span class="cifra__txt">panes por semana</span>
+        </li>
+        <li class="cifra">
+          <span class="cifra__num" data-contar="250">+250</span>
+          <span class="cifra__txt">clientes</span>
+        </li>
+        <li class="cifra cifra--tamanos">
+          <span class="cifra__num"><span data-contar="10" data-sin-mas>10</span><span class="cifra__y"> y </span><span data-contar="12" data-sin-mas>12</span></span>
+          <span class="cifra__txt cifra__txt--domos">centímetros
+            <span class="cifra__domos" aria-hidden="true">
+              <svg class="domo-10" viewBox="0 0 24 14"><use href="#i-cupula"/></svg>
+              <svg class="domo-12" viewBox="0 0 24 14"><use href="#i-cupula"/></svg>
+            </span>
+          </span>
+        </li>
+        <li class="cifra cifra--pais">
+          <span class="cifra__palabra">Todo el país</span>
+          <span class="cifra__txt">envíos</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 5. Cómo comprar -->
+    <section class="compra grano" id="como-comprar" aria-labelledby="compra-titulo">
+      <div class="contenedor">
+        <h2 class="titulo-xl" id="compra-titulo">¿Cómo querés comprar?</h2>
+        <ul class="compra__grilla">
+          <li class="compra__card">
+            <div class="compra__media compra__media--ilus">
+              <!-- Fábrica con humo y camión saliendo, como en "Cómo pedir" -->
+              <svg class="ilus ilus--envio" viewBox="0 0 120 120" aria-hidden="true">
+                <g fill="#FCF4E9">
+                  <circle class="h-humo" style="--i:0" cx="14" cy="34" r="4"/>
+                  <circle class="h-humo" style="--i:1" cx="14" cy="34" r="4"/>
+                  <circle class="h-humo" style="--i:2" cx="28" cy="40" r="3.4"/>
+                  <circle class="h-humo" style="--i:3" cx="28" cy="40" r="3.4"/>
+                </g>
+                <rect x="11" y="36" width="6.5" height="26" fill="#C98A3A"/>
+                <rect x="25" y="42" width="6" height="20" fill="#C98A3A"/>
+                <path d="M6 94V60l12 7v-7l12 7v-7l12 7v27z" fill="#E4A650"/>
+                <rect x="11" y="74" width="7" height="7" rx="1" fill="#3A0105"/>
+                <rect x="23" y="74" width="7" height="7" rx="1" fill="#3A0105"/>
+                <rect x="34" y="80" width="6" height="14" rx="1" fill="#3A0105"/>
+                <path d="M2 95h116" stroke="#FCF4E9" stroke-width="1.6" opacity=".35"/>
+                <g class="t-ruta" stroke="#FCF4E9" stroke-width="2" stroke-linecap="round" opacity=".55">
+                  <path d="M50 101h8M66 101h8M82 101h8M98 101h8M114 101h8"/>
+                </g>
+                <g class="t-camion">
+                  <rect x="50" y="56" width="40" height="30" rx="3" fill="#FCF4E9"/>
+                  <path d="M63 77c0-4.8 3.3-8 7.4-8s7.4 3.2 7.4 8z" fill="#570208"/>
+                  <path d="M90 64h11.5l8.5 10.5V86H90z" fill="#E4A650"/>
+                  <path d="M93.5 67.5h6.5l5.5 7H93.5z" fill="#3A0105"/>
+                  <g class="rueda"><circle cx="62" cy="88" r="6.5" fill="#1A1212" stroke="#FCF4E9" stroke-width="2.6"/><path d="M62 83v10" stroke="#E4A650" stroke-width="2"/></g>
+                  <g class="rueda"><circle cx="99" cy="88" r="6.5" fill="#1A1212" stroke="#FCF4E9" stroke-width="2.6"/><path d="M99 83v10" stroke="#E4A650" stroke-width="2"/></g>
+                </g>
+              </svg>
+            </div>
+            <h3 class="compra__titulo">Compra mayorista</h3>
+            <p class="compra__bajada">Para hamburgueserías, restaurantes y distribuidores de alto volumen.</p>
+            <ul class="compra__lista">
+              <li>Atención personalizada</li>
+              <li>Precios especiales por volumen</li>
+              <li>La misma cúpula en cada entrega</li>
+              <li>Logística a todo el país</li>
+            </ul>
+            <a class="btn btn--dorado btn--bloque" data-wa data-wa-texto="Hola Freman! Quiero hacer una compra mayorista para mi local y convertirme en cliente. ¿Me pasan los precios y cómo arrancamos?" href="https://wa.me/5491167595053" target="_blank" rel="noopener">Hablar con un asesor</a>
+          </li>
+          <li class="compra__card">
+            <div class="compra__media compra__media--ilus">
+              <!-- Caja con los panes asomando: el paquete de 6 -->
+              <svg class="ilus ilus--caja" viewBox="0 0 120 120" aria-hidden="true">
+                <g class="b-caja">
+                  <path class="b-solapa" d="M30 62 16 50l19-7 15 12z" fill="#C98A3A"/>
+                  <path class="b-solapa" d="M90 62l14-12-19-7-15 12z" fill="#C98A3A"/>
+                  <g class="b-pan" style="--i:0"><path d="M33 60c0-5.4 3.9-9.2 8.7-9.2s8.7 3.8 8.7 9.2z" fill="#E4A650"/></g>
+                  <g class="b-pan" style="--i:2"><path d="M70 60c0-5.4 3.9-9.2 8.7-9.2s8.7 3.8 8.7 9.2z" fill="#E4A650"/></g>
+                  <g class="b-pan" style="--i:1"><path d="M49 60c0-6.6 4.8-11.2 10.7-11.2S70.4 53.4 70.4 60z" fill="#F0BC72"/></g>
+                  <path d="M28 60h64v36a5 5 0 0 1-5 5H33a5 5 0 0 1-5-5z" fill="#D79B49"/>
+                  <path d="M28 60h64v7H28z" fill="#C98A3A"/>
+                  <rect x="43" y="74" width="34" height="16" rx="3" fill="#FCF4E9"/>
+                  <path d="M52 86c0-4 2.8-6.8 6.4-6.8S64.8 82 64.8 86z" fill="#570208"/>
+                  <rect x="67" y="79" width="6" height="2.2" rx="1.1" fill="#E4A650"/>
+                  <rect x="67" y="83.5" width="4" height="2.2" rx="1.1" fill="#E4A650"/>
+                </g>
+              </svg>
+            </div>
+            <h3 class="compra__titulo">Compra minorista</h3>
+            <p class="compra__bajada">Ideal para compras chicas o para probarlos por primera vez.</p>
+            <ul class="compra__lista">
+              <li>Sin pedido mínimo</li>
+              <li>Paquetes de 6 panes</li>
+              <li>Armás el pedido acá en la web</li>
+              <li>Retiro en fábrica o envío</li>
+            </ul>
+            <a class="btn btn--linea btn--bloque" href="#productos">Comprar ahora</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. Productos -->
+    <section class="productos grano" id="productos" aria-labelledby="productos-titulo">
+      <div class="contenedor">
+        <div class="productos__cab">
+          <h2 class="titulo-xl" id="productos-titulo">Nuestros panes</h2>
+          <p class="productos__mayor">¿Comprás por mayor? <a data-wa data-wa-texto="Hola Freman! Quiero consultar precios mayoristas." href="https://wa.me/5491167595053" target="_blank" rel="noopener">Consultá precios mayoristas por WhatsApp</a></p>
+        </div>
+        <div class="filtros" role="group" aria-label="Filtrar por categoría" data-filtros></div>
+        <p class="productos__pack" data-pack-aviso>Los panes se venden en paquetes de 6.</p>
+        <p class="sr-only" aria-live="polite" data-filtro-aviso></p>
+        <div class="catalogo" id="catalogo" data-catalogo>
+          <p class="catalogo__error" data-catalogo-error hidden>No pudimos cargar los productos. Escribinos por <a href="https://wa.me/5491167595053">WhatsApp</a> y te pasamos el catálogo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Squeeze test -->
+    <section class="squeeze grano domo" id="squeeze" aria-labelledby="squeeze-titulo">
+      <div class="contenedor squeeze__in">
+        <figure class="squeeze__marco">
+          <video class="squeeze__video" data-squeeze-video muted loop playsinline preload="metadata" poster="assets/video/squeeze-test-poster.jpg" width="464" height="832" aria-label="Una mano aprieta un Pan Premium y la miga queda compacta, sin volver a su forma">
+            <source src="assets/video/squeeze-test.webm" type="video/webm">
+            <source src="assets/video/squeeze-test.mp4" type="video/mp4">
+          </video>
+          <button class="squeeze__pausa" type="button" data-squeeze-pausa aria-pressed="false">Pausar video</button>
+        </figure>
+        <div class="squeeze__texto">
+          <h2 class="squeeze__titulo" id="squeeze-titulo">
+            <span class="sq sq--a" data-sq-a>Apretalo.</span>
+            <span class="sq sq--b" data-sq-b>No vuelve…</span>
+          </h2>
+          <p class="squeeze__p"><span class="squeeze__sigue">Se apelmaza con la hamburguesa.</span> Lo apretás con toda la mano y la miga se queda donde la dejaste: se compacta, abraza la carne y no se desarma.</p>
+          <p class="squeeze__p">Por eso acompaña perfectamente a cada hamburguesa, de la primera a la última mordida. Un pan suave que se acomoda a lo que le pongas arriba, en vez de pelearse con él.</p>
+          <p class="squeeze__nota">En el video, nuestro Pan Premium.</p>
+          <a class="btn btn--dorado" href="#producto-premium" data-ir-premium>Quiero el Premium</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Muestras sin cargo -->
+    <section class="muestra grano domo" id="muestra" aria-labelledby="muestra-titulo">
+      <div class="contenedor muestra__in">
+        <div class="muestra__texto">
+          <h2 class="titulo-xl" id="muestra-titulo">Muestras sin cargo del mejor pan para tu local</h2>
+          <p class="muestra__bajada">¿Tenés una hamburguesería, un bar o una distribuidora y querés probar nuestro pan? Completá estos datos y te mandamos una muestra sin cargo, para que la pruebes con tu carne, en tu plancha y con tus clientes.</p>
+          <ul class="muestra__lista">
+            <li>Más de 250 locales ya trabajan con nuestro pan</li>
+            <li>Más de 10.000 panes por semana, iguales en cada pedido</li>
+            <li>Retiro en fábrica o envío a todo el país</li>
+            <li>Sin compromiso: probalo y después charlamos</li>
+          </ul>
+        </div>
+        <form class="form muestra__form" data-form-muestra novalidate>
+          <div class="campo">
+            <label for="m-nombre">Tu nombre</label>
+            <input id="m-nombre" name="nombre" autocomplete="name" required aria-describedby="m-nombre-err">
+            <p class="campo__error" id="m-nombre-err"></p>
+          </div>
+          <div class="campo">
+            <label for="m-local">Nombre del local</label>
+            <input id="m-local" name="local" autocomplete="organization" required aria-describedby="m-local-err">
+            <p class="campo__error" id="m-local-err"></p>
+          </div>
+          <div class="campo">
+            <label for="m-zona">Zona</label>
+            <input id="m-zona" name="zona" placeholder="Ej: Quilmes, Berazategui" required aria-describedby="m-zona-err">
+            <p class="campo__error" id="m-zona-err"></p>
+          </div>
+          <div class="campo">
+            <label for="m-ig">Instagram del local <span class="campo__opc">(opcional)</span></label>
+            <input id="m-ig" name="instagram" placeholder="@tulocal" autocapitalize="off" aria-describedby="m-ig-err">
+            <p class="campo__error" id="m-ig-err"></p>
+          </div>
+          <div class="campo campo--ancho">
+            <label for="m-consumo">Consumo semanal aproximado</label>
+            <select id="m-consumo" name="consumo" required aria-describedby="m-consumo-err">
+              <option value="">Elegí una opción</option>
+              <option>Menos de 100 panes</option>
+              <option>Entre 100 y 300 panes</option>
+              <option>Entre 300 y 1.000 panes</option>
+              <option>Más de 1.000 panes</option>
+            </select>
+            <p class="campo__error" id="m-consumo-err"></p>
+          </div>
+          <button class="btn btn--dorado campo--ancho" type="submit">Pedir muestra por WhatsApp</button>
+          <p class="form__nota campo--ancho">Se abre WhatsApp con tus datos listos para enviar.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 9. Nosotros -->
+    <section class="nosotros crema domo" id="nosotros" aria-labelledby="nosotros-titulo">
+      <div class="contenedor nosotros__in">
+        <div class="nosotros__texto">
+          <h2 class="nosotros__titulo" id="nosotros-titulo">Somos dos pibes de 21&nbsp;años de zona sur.</h2>
+          <p>Tener nuestra propia fábrica era algo que decíamos medio en chiste. Hoy salen de nuestros hornos más de 10.000 panes por semana.</p>
+          <p>Probamos harinas, leudados y tiempos de horno hasta que el pan quedó como lo imaginábamos: suave, con brillo e igual en cada pedido. Con la mejor materia prima, porque un pan premium no admite atajos.</p>
+        </div>
+        <div class="nosotros__fotos">
+          <figure class="arco arco--alto" data-parallax="-8">
+            <img src="assets/fabrica/bandejas-masa.webp" width="760" height="1013" loading="lazy" decoding="async" alt="Rack con bandejas de masa lista para entrar al horno">
+          </figure>
+          <figure class="arco arco--bajo" data-parallax="10">
+            <img src="assets/fabrica/rack-bandejas.webp" width="720" height="960" loading="lazy" decoding="async" alt="Rack de la fábrica con varias bandejas llenas de panes dorados recién horneados">
+          </figure>
+        </div>
+        <blockquote class="nosotros__cita">
+          <p>Freman es eso: un sueño de barrio hecho con paciencia, harina y horno.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- 10. Por qué Freman -->
+    <section class="porque grano" id="por-que" aria-labelledby="porque-titulo">
+      <div class="contenedor">
+        <h2 class="titulo-xl" id="porque-titulo">Por qué Freman</h2>
+        <ul class="porque__lista">
+          <li><h3>Materia prima de primera</h3><p>Usamos la mejor que se consigue en el mercado. Un pan premium no admite atajos.</p></li>
+          <li><h3>Una receta que tardó en salir</h3><p>Probamos harinas, leudados y tiempos de horno hasta que el pan quedó como lo imaginábamos.</p></li>
+          <li><h3>Igual en cada pedido</h3><p>Suave, con brillo y con la misma cúpula, pedido tras pedido.</p></li>
+          <li><h3>Producción a escala</h3><p>Más de 10.000 panes por semana salen de nuestros hornos.</p></li>
+        </ul>
+      </div>
+      <div class="galeria" data-galeria>
+        <ul class="galeria__pista" data-galeria-pista>
+          <li class="galeria__item galeria__item--alto"><img src="assets/fabrica/rack-bandejas.webp" width="720" height="960" loading="lazy" decoding="async" alt="Rack de la fábrica con varias bandejas llenas de panes dorados recién horneados"><span>Bandeja tras bandeja</span></li>
+          <li class="galeria__item galeria__item--alto"><img src="assets/fabrica/rack-produccion.webp" width="760" height="1013" loading="lazy" decoding="async" alt="Rack de producción con bandejas de panes"><span>El rack de producción</span></li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- 11. Cómo pedir -->
+    <section class="pasos crema domo" id="como-pedir" aria-labelledby="pasos-titulo">
+      <div class="contenedor">
+        <h2 class="titulo-xl" id="pasos-titulo">Cómo pedir</h2>
+        <ol class="bandeja" data-bandeja>
+          <li class="bandeja__paso">
+            <span class="bandeja__hueco"><b>1</b>
+              <!-- Menú: los panes aparecen en la carta y una marca va eligiendo -->
+              <svg class="ilus ilus--menu" viewBox="0 0 120 120" aria-hidden="true">
+                <g class="m-carta">
+                  <rect x="31" y="14" width="58" height="92" rx="7" fill="#FCF4E9"/>
+                  <path d="M51 33c0-5.6 4-9 9-9s9 3.4 9 9z" fill="#570208"/>
+                  <rect x="44" y="37" width="32" height="2.4" rx="1.2" fill="#E4A650"/>
+                  <rect class="m-sel" x="36" y="47" width="48" height="15" rx="5" fill="#E4A650" opacity=".3"/>
+                  <g class="m-fila" style="--i:0"><path d="M40 59c0-4 2.9-6.6 6.4-6.6s6.4 2.6 6.4 6.6z" fill="#E4A650"/><rect x="57" y="51.5" width="23" height="2.6" rx="1.3" fill="#570208"/><rect x="57" y="56.5" width="14" height="2" rx="1" fill="#570208" opacity=".45"/></g>
+                  <g class="m-fila" style="--i:1"><path d="M40 75c0-4 2.9-6.6 6.4-6.6s6.4 2.6 6.4 6.6z" fill="#E4A650"/><rect x="57" y="67.5" width="20" height="2.6" rx="1.3" fill="#570208"/><rect x="57" y="72.5" width="16" height="2" rx="1" fill="#570208" opacity=".45"/></g>
+                  <g class="m-fila" style="--i:2"><path d="M40 91c0-4 2.9-6.6 6.4-6.6s6.4 2.6 6.4 6.6z" fill="#E4A650"/><rect x="57" y="83.5" width="24" height="2.6" rx="1.3" fill="#570208"/><rect x="57" y="88.5" width="12" height="2" rx="1" fill="#570208" opacity=".45"/></g>
+                </g>
+              </svg>
+            </span>
+            <h3>Elegí tus panes</h3><p>Tipo y tamaño: 10 o 12 cm.</p>
+          </li>
+          <li class="bandeja__paso">
+            <span class="bandeja__hueco"><b>2</b>
+              <!-- Carrito: los panes caen adentro y el carrito avanza -->
+              <svg class="ilus ilus--carrito" viewBox="0 0 120 120" aria-hidden="true">
+                <g class="c-carro">
+                  <g class="c-pan" style="--i:0"><path d="M38 70c0-5 3.6-8.5 8.5-8.5s8.5 3.5 8.5 8.5z" fill="#E4A650"/></g>
+                  <g class="c-pan" style="--i:1"><path d="M53 70c0-5 3.6-8.5 8.5-8.5s8.5 3.5 8.5 8.5z" fill="#F0BC72"/></g>
+                  <g class="c-pan" style="--i:2"><path d="M68 70c0-5 3.6-8.5 8.5-8.5s8.5 3.5 8.5 8.5z" fill="#E4A650"/></g>
+                  <path d="M16 36h11l10 42h48l9-30H33" fill="none" stroke="#FCF4E9" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M35 58h55" stroke="#FCF4E9" stroke-width="2.5" opacity=".35"/>
+                  <g class="rueda"><circle cx="45" cy="90" r="6.5" fill="#1A1212" stroke="#FCF4E9" stroke-width="3"/><path d="M45 85v10" stroke="#E4A650" stroke-width="2"/></g>
+                  <g class="rueda"><circle cx="80" cy="90" r="6.5" fill="#1A1212" stroke="#FCF4E9" stroke-width="3"/><path d="M80 85v10" stroke="#E4A650" stroke-width="2"/></g>
+                </g>
+              </svg>
+            </span>
+            <h3>Armá tu pedido</h3><p>Sumá cantidades al carrito, sin mínimo.</p>
+          </li>
+          <li class="bandeja__paso">
+            <span class="bandeja__hueco"><b>3</b>
+              <!-- Carta: el sobre vuela y llega con doble tilde -->
+              <svg class="ilus ilus--carta" viewBox="0 0 120 120" aria-hidden="true">
+                <g class="k-lineas" stroke="#E4A650" stroke-width="2.6" stroke-linecap="round">
+                  <path d="M8 52h14"/><path d="M4 63h18"/><path d="M10 74h12"/>
+                </g>
+                <g class="k-sobre">
+                  <rect x="28" y="42" width="64" height="44" rx="5" fill="#FCF4E9"/>
+                  <path d="M30 45l30 23 30-23" fill="none" stroke="#C9B497" stroke-width="2.6" stroke-linejoin="round"/>
+                  <path d="M31 84l20-18M89 84L69 66" stroke="#DCCAB0" stroke-width="2"/>
+                  <path d="M52.5 73c0-4.6 3.3-7.8 7.5-7.8s7.5 3.2 7.5 7.8z" fill="#570208"/>
+                </g>
+                <path class="k-tilde" d="M64 99l4.5 4.5 9-10M74 99l4.5 4.5 9-10" fill="none" stroke="#E4A650" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <h3>Envialo por WhatsApp</h3><p>El mensaje se arma solo, como una carta.</p>
+          </li>
+          <li class="bandeja__paso">
+            <span class="bandeja__hueco"><b>4</b>
+              <!-- Fábrica con humo y camión de envíos -->
+              <svg class="ilus ilus--envio" viewBox="0 0 120 120" aria-hidden="true">
+                <g fill="#FCF4E9">
+                  <circle class="h-humo" style="--i:0" cx="14" cy="34" r="4"/>
+                  <circle class="h-humo" style="--i:1" cx="14" cy="34" r="4"/>
+                  <circle class="h-humo" style="--i:2" cx="28" cy="40" r="3.4"/>
+                  <circle class="h-humo" style="--i:3" cx="28" cy="40" r="3.4"/>
+                </g>
+                <rect x="11" y="36" width="6.5" height="26" fill="#C98A3A"/>
+                <rect x="25" y="42" width="6" height="20" fill="#C98A3A"/>
+                <path d="M6 94V60l12 7v-7l12 7v-7l12 7v27z" fill="#E4A650"/>
+                <rect x="11" y="74" width="7" height="7" rx="1" fill="#3A0105"/>
+                <rect x="23" y="74" width="7" height="7" rx="1" fill="#3A0105"/>
+                <rect x="34" y="80" width="6" height="14" rx="1" fill="#3A0105"/>
+                <path d="M2 95h116" stroke="#FCF4E9" stroke-width="1.6" opacity=".35"/>
+                <g class="t-ruta" stroke="#FCF4E9" stroke-width="2" stroke-linecap="round" opacity=".55">
+                  <path d="M50 101h8M66 101h8M82 101h8M98 101h8M114 101h8"/>
+                </g>
+                <g class="t-camion">
+                  <rect x="50" y="56" width="40" height="30" rx="3" fill="#FCF4E9"/>
+                  <path d="M63 77c0-4.8 3.3-8 7.4-8s7.4 3.2 7.4 8z" fill="#570208"/>
+                  <path d="M90 64h11.5l8.5 10.5V86H90z" fill="#E4A650"/>
+                  <path d="M93.5 67.5h6.5l5.5 7H93.5z" fill="#3A0105"/>
+                  <g class="rueda"><circle cx="62" cy="88" r="6.5" fill="#1A1212" stroke="#FCF4E9" stroke-width="2.6"/><path d="M62 83v10" stroke="#E4A650" stroke-width="2"/></g>
+                  <g class="rueda"><circle cx="99" cy="88" r="6.5" fill="#1A1212" stroke="#FCF4E9" stroke-width="2.6"/><path d="M99 83v10" stroke="#E4A650" stroke-width="2"/></g>
+                </g>
+              </svg>
+            </span>
+            <h3>Retiralo o recibilo</h3><p>En la fábrica o con envío a tu local.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 12. Retiro y envíos -->
+    <section class="retiro grano domo" id="retiro" aria-labelledby="retiro-titulo">
+      <div class="contenedor retiro__in">
+        <div class="retiro__texto">
+          <h2 class="titulo-xl" id="retiro-titulo">Retiro y envíos</h2>
+          <dl class="datos">
+            <div><dt>Fábrica</dt><dd><span data-cfg="direccion">Río Turbio 3769</span><br><span data-cfg="localidad">Florencio Varela, Buenos Aires</span></dd></div>
+            <div><dt>Retiro</dt><dd data-horarios>Coordiná el día y horario por WhatsApp.</dd></div>
+            <div><dt>Envíos</dt><dd>A todo el país.</dd></div>
+          </dl>
+          <div class="botones">
+            <a class="btn btn--dorado" data-maps href="https://www.google.com/maps/search/?api=1&amp;query=R%C3%ADo+Turbio+3769,+Florencio+Varela,+Buenos+Aires" target="_blank" rel="noopener">Cómo llegar</a>
+            <a class="btn btn--linea" data-wa data-wa-texto="Hola Freman! Quiero consultar por un envío." href="https://wa.me/5491167595053" target="_blank" rel="noopener">Consultar un envío</a>
+          </div>
+        </div>
+        <div class="retiro__mapa arco">
+          <iframe data-mapa title="Mapa de la fábrica de Freman en Río Turbio 3769, Florencio Varela" src="https://www.google.com/maps?q=R%C3%ADo+Turbio+3769,+Florencio+Varela,+Buenos+Aires&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Preguntas -->
+    <section class="faq grano" id="preguntas" aria-labelledby="faq-titulo">
+      <div class="contenedor faq__in">
+        <h2 class="titulo-xl" id="faq-titulo">Preguntas frecuentes</h2>
+        <div class="faq__lista" data-faq></div>
+      </div>
+    </section>
+
+    <!-- 14. CTA final -->
+    <section class="final grano" id="contacto" aria-labelledby="final-titulo">
+      <div class="contenedor final__in">
+        <h2 class="final__titulo" id="final-titulo" data-final>¿Probamos?</h2>
+        <div class="botones botones--centro">
+          <a class="btn btn--dorado btn--grande" data-wa href="https://wa.me/5491167595053" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+          <a class="btn btn--linea btn--grande" href="#muestra">Pedí tu muestra sin cargo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 15. Footer -->
+  <footer class="footer grano">
+    <div class="contenedor footer__in">
+      <img class="footer__logo" src="assets/logo/freman-logo-transparente.webp" width="480" height="174" loading="lazy" alt="Freman Panes Premium">
+      <div class="footer__col">
+        <h2 class="footer__h">Contacto</h2>
+        <ul>
+          <li><a data-wa href="https://wa.me/5491167595053" target="_blank" rel="noopener">WhatsApp <span data-cfg="whatsappVisible">11 6759-5053</span></a></li>
+          <li><a data-ig href="https://instagram.com/freman.arg" target="_blank" rel="noopener">Instagram <span data-cfg="instagramVisible">@freman.arg</span></a></li>
+          <li><a data-mail href="mailto:freigi22fn@gmail.com" data-cfg="mail">freigi22fn@gmail.com</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2 class="footer__h">Fábrica</h2>
+        <p><span data-cfg="direccion">Río Turbio 3769</span><br><span data-cfg="localidad">Florencio Varela, Buenos Aires</span></p>
+      </div>
+      <nav class="footer__col" aria-label="Pie de página">
+        <h2 class="footer__h">Secciones</h2>
+        <ul>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#como-pedir">Cómo pedir</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer__copy contenedor">© Freman — Florencio Varela, Buenos Aires</p>
+  </footer>
+
+  <!-- 16. Botón flotante -->
+  <a class="fab" data-wa data-fab href="https://wa.me/5491167595053" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+    <svg aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+
+  <!-- Carrito -->
+  <div class="velo" data-velo hidden></div>
+  <aside class="carrito grano" id="carrito" data-carrito role="dialog" aria-modal="true" aria-labelledby="carrito-titulo" hidden>
+    <div class="carrito__cab">
+      <h2 class="carrito__titulo" id="carrito-titulo">Tu pedido</h2>
+      <button class="icono-btn" type="button" data-cerrar-carrito aria-label="Cerrar pedido"><svg aria-hidden="true"><use href="#i-cerrar"/></svg></button>
+    </div>
+    <div class="carrito__cuerpo">
+      <ul class="carrito__lista" data-carrito-lista></ul>
+      <div class="carrito__vacio" data-carrito-vacio>
+        <svg aria-hidden="true" viewBox="0 0 24 14"><use href="#i-cupula"/></svg>
+        <p>Todavía no agregaste panes.</p>
+        <a class="btn btn--linea btn--chico" href="#productos" data-cerrar-carrito>Ver productos</a>
+      </div>
+    </div>
+    <div class="carrito__pie" data-carrito-pie hidden>
+      <p class="carrito__total"><span>Total estimado</span> <strong data-carrito-total>—</strong></p>
+      <p class="carrito__nota" data-carrito-nota></p>
+      <div class="campo">
+        <label for="c-nombre">Tu nombre <span class="campo__opc">(opcional)</span></label>
+        <input id="c-nombre" autocomplete="name" data-c-nombre>
+      </div>
+      <fieldset class="entrega">
+        <legend>¿Cómo lo recibís?</legend>
+        <label><input type="radio" name="entrega" value="Retiro en fábrica" data-c-entrega> Retiro en fábrica</label>
+        <label><input type="radio" name="entrega" value="Envío" data-c-entrega> Envío</label>
+      </fieldset>
+      <button class="btn btn--dorado btn--bloque" type="button" data-enviar-pedido>Enviar pedido por WhatsApp</button>
+      <button class="link-btn" type="button" data-vaciar>Vaciar pedido</button>
+    </div>
+  </aside>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
